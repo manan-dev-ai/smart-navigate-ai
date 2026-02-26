@@ -1,0 +1,13 @@
+[project]
+name = "smart-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "asyncio>=4.0.0",
+    "dotenv>=0.9.9",
+    "openai>=2.24.0",
+    "playwright>=1.58.0",
+    "streamlit>=1.54.0",
+]

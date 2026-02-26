@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+current_view.png
+step_*.png
